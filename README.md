@@ -9,17 +9,19 @@ Tema LuCI pastel ringan untuk OpenWrt, dilengkapi **Dashboard monitor multi-WAN*
 
 ## Screenshot
 
-| Dashboard | Panel Status |
+| Dashboard |
+|---|
+| ![Dashboard](docs/screenshots/dashboard.png) |
+| Halaman login | Panel Status |
 |---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Panel Status](docs/screenshots/status-panel.png) |
+| ![Login](docs/screenshots/login.png) | ![Panel Status](docs/screenshots/status-panel.png) |
 
 | Pengaturan Bot Telegram | Mode gelap |
 |---|---|
 | ![Bot Telegram](docs/screenshots/telegram-bot.png) | ![Mode gelap](docs/screenshots/dark-mode.png) |
 
-| Halaman login |
-|---|
-| ![Login](docs/screenshots/login.png) |
+
+
 
 ## Keunggulan
 
